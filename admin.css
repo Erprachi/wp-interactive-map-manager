@@ -1,0 +1,17 @@
+.imm-admin-fields { max-width: 100%; }
+.imm-admin-fields label { display: block; margin-bottom: 5px; }
+.imm-admin-search-row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:10px 0; }
+.imm-admin-search-note { color:#646970; }
+.imm-admin-grid { display:grid; grid-template-columns:repeat(2,minmax(180px,1fr)); gap:16px; }
+.imm-location-results { display:none; margin:10px 0; border:1px solid #c3c4c7; background:#fff; max-width:900px; }
+.imm-location-result { padding:10px 12px; border-bottom:1px solid #e2e4e7; display:flex; justify-content:space-between; gap:15px; align-items:center; }
+.imm-location-result:last-child { border-bottom:0; }
+.imm-location-result-name { flex:1; }
+.imm-location-result button { flex-shrink:0; }
+.imm-location-status { margin:8px 0; font-weight:600; }
+.imm-location-status.success { color:#008a20; }
+.imm-location-status.error { color:#b32d2e; }
+.imm-location-status.loading { color:#646970; }
+.imm-admin-map { width:100%; height:320px; margin:12px 0; border:1px solid #c3c4c7; background:#e8e8e8; }
+.imm-region-editor-map { height:450px; }
+@media(max-width:782px) { .imm-admin-grid { grid-template-columns:1fr; } .imm-location-result { align-items:flex-start; flex-direction:column; } }
